@@ -1,8 +1,7 @@
 # Hi, I'm Harrison
+Building AI agent evals. 
 
-Founding Engineer at [MakeTimeFlow](https://maketimeflow.com), building production AI agent systems: voice coaching, LLM orchestration, real-time integrations.
-
-Previously led engineering on two NSF-funded research platforms at the University of Houston and built deep learning training pipelines for medical imaging at UChicago Radiology.
+Previously founding Engineer at [MakeTimeFlow](https://maketimeflow.com), building production AI agent systems: voice coaching, LLM orchestration, real-time integrations. Before that, led engineering on two NSF-funded research platforms at the University of Houston and built deep learning training pipelines for medical imaging at UChicago Radiology.
 
 M.A.S. in Computer Science, Illinois Institute of Technology.
 

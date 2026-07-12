@@ -5,4 +5,4 @@ Previously founding Engineer at [MakeTimeFlow](https://maketimeflow.com), buildi
 
 M.A.S. in Computer Science, Illinois Institute of Technology.
 
-[Website](https://harrisonmohr.com) &#183; [LinkedIn](https://www.linkedin.com/in/jack-harrison-m-4280b9a5/)
+[Website](https://harrisonmohr.com) &#183; [LinkedIn](https://www.linkedin.com/in/harrison-m-4280b9a5/)
